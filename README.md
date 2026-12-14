@@ -2,6 +2,12 @@
 
 Hands-on practice building, training and evaluating feed-forward neural networks for classification in PyTorch. Three real tabular datasets cover binary classification, multi-class classification with imbalanced classes, and messy data with categorical features and missing values. Every model is assessed with confusion matrices, accuracy, ROC curves and AUC.
 
+## Architecture
+
+![Neural Network Classification with PyTorch architecture](docs/architecture.png)
+
+Three tabular classifiers that share one reusable training class with checkpoint and resume.
+
 ## Skills practised
 
 - **Binary and multi-class classification**: sigmoid output with `BCELoss` vs. raw logits with `CrossEntropyLoss` and `Softmax` + `argmax` for predictions
